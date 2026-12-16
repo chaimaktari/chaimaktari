@@ -1,37 +1,86 @@
-![Noir Blanc Minimal Simple Moderne Typographie La Fin YouTube Intro Vidéo](https://github.com/chaimaktari/chaimaktari/assets/116182321/b7befb7e-8318-4b87-a7ee-e6a8c8b39e84)
+<h1 align="center">Chaima Ktari</h1>
+<h3 align="center">Software Engineer · Full Stack Developer (.NET · Java · Angular · React)</h3>
 
+<p align="center">
+  <a href="https://chaimaktari.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/chaima-ktari-544a321ba/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ktarichaima6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-Hi 👋, I'm Chaima Ktari
+<p align="center">📍 Tunis, Tunisia · 🎓 Computer Science Engineering degree — ESPRIT</p>
 
-Computer Science Engineer, graduated from ESPRIT, with a background in software development and a strong interest in building practical and scalable digital solutions.
-
-My experience covers Full Stack Web Development, backend and frontend development, databases, APIs, and software engineering. I have worked with technologies such as .NET, ASP.NET Core, Java, Spring Boot, React, Angular, Python, SQL Server, and MySQL.
-
-I'm also interested in Artificial Intelligence and enjoy exploring how modern technologies can be integrated into real-world applications to automate processes, improve efficiency, and solve complex problems.
-
-Curious, adaptable, and solution-oriented, I enjoy learning new technologies, working on challenging projects, and turning ideas into functional applications.
-
-📫 How to reach me: ktarichaima6@gmail.com
-# 💫 About Me: 
-🔭 Im currint student <br>🌱 Learning about DevOps and cloud technologies to enhance my software deployment skills<br>👯 Looking to collaborate on projects related to web applications<br>💬 Happy to chat about web development, software architecture, or any tech-related topics.<br>💡 Passionate about continuous learning and staying up-to-date with the latest trends in software development<br>📚 "Currently diving into the world of artificial intelligence and machine learning, exploring tools
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaima-ktari-544a321ba/)
-
-
-<h3 align="left">Languages and Tools:</h3>
-
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://symfony.com" target="_blank" rel="noreferrer"> <img src="https://symfony.com/logos/symfony_black_03.svg" alt="symfony" width="40" height="40"/> </a> </p>
-
-
-
-### 🔝 Top Contributed Repo
-
-[![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=chaimaktari&limit=5&theme=dark&combine_all_yearly_contributions=true)](https://github.com/chaimaktari)
-
-For inspecting our ERP project :
- Coconsult-frontend repository in [Coconsult-frontend](https://github.com/ImenHadj/Coconsult-frontend) as well as the backend part Coconsult-backend  [Coconsult-backend (branche chaimaRh)](https://github.com/ImenHadj/Coconsult-backend/tree/chaimaRh).
 ---
-[![](https://visitcount.itsvg.in/api?id=chaimaktari&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👩‍💻 About me
+
+I'm a **Computer Science Engineer** who builds end-to-end web applications, from REST APIs and relational databases to responsive front-ends. I have hands-on experience with **ASP.NET Core / C#**, **Java / Spring Boot**, **Angular** and **React**, working in agile teams on business applications such as ERP modules.
+
+I care about clean architecture, maintainable code and shipping features that solve real business problems. I'm currently deepening my skills in **DevOps / cloud** and **applied AI** to build, deploy and automate smarter applications.
+
+**What I bring to a team**
+
+- Full stack delivery: API design, data modeling, front-end integration
+- Solid foundations in OOP, design patterns and software engineering practices
+- Team experience with Git workflows and agile (Scrum) projects
+- Fast learner, autonomous, and focused on results
+
+---
+
+## 🛠️ Tech stack
+
+**Back-end**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+
+**Front-end**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Databases**
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+## 🚀 Featured projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **CoConsult — ERP** | Team-built ERP for a consulting firm. I developed the **HR module** (back-end and front-end). · [Front-end](https://github.com/ImenHadj/Coconsult-frontend) · [Back-end (branch `chaimaRh`)](https://github.com/ImenHadj/Coconsult-backend/tree/chaimaRh) · [Backend repo](https://github.com/chaimaktari/5se1-g7-coconsult-backend) | Spring Boot · Angular |
+| **[Portfolio](https://github.com/chaimaktari/Portfolio)** | Personal portfolio — responsive, light/dark theme, FR/EN. [🌐 Live](https://chaimaktari.github.io/Portfolio/) | HTML · CSS · JavaScript |
+| **[Projet-SpringBoot](https://github.com/chaimaktari/Projet-SpringBoot)** | Back-end application built with Spring Boot | Java · Spring Boot |
+
+---
+
+## 📈 Currently
+
+- 🌱 Strengthening my **DevOps & cloud** skills (CI/CD, containers, deployment)
+- 🤖 Exploring **AI / machine learning** integration into real-world applications
+- 💼 **Open to opportunities** as a Software Engineer / Full Stack Developer
+
+---
+
+<p align="center"><i>Let's connect — I'm always happy to talk about software architecture, web development and new projects.</i></p>
